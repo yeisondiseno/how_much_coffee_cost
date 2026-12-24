@@ -1,12 +1,16 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { BASE_URL } from "@/lib/config";
+import { FAQ_LOCALES } from "@/lib/faq/messages";
 import { LEGAL_PAGE_SLUGS } from "@/lib/legal-sections";
 
-const buildAlternates = (pathSuffix: string) => ({
+const buildAlternates = (
+  pathSuffix: string,
+  locales: readonly string[] = routing.locales,
+) => ({
   languages: {
     ...Object.fromEntries(
-      routing.locales.map((loc) => [loc, `${BASE_URL}/${loc}${pathSuffix}`]),
+      locales.map((loc) => [loc, `${BASE_URL}/${loc}${pathSuffix}`]),
     ),
     "x-default": `${BASE_URL}/${routing.defaultLocale}${pathSuffix}`,
   },
@@ -33,13 +37,15 @@ const sitemap = (): MetadataRoute.Sitemap => {
         alternates: buildAlternates(`/${slug}`),
       });
     }
+  }
 
+  for (const locale of FAQ_LOCALES) {
     entries.push({
       url: `${BASE_URL}/${locale}/faq`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
-      alternates: buildAlternates("/faq"),
+      alternates: buildAlternates("/faq", FAQ_LOCALES),
     });
   }
 

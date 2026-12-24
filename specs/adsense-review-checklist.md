@@ -2,6 +2,10 @@
 
 Usar **después de desplegar** los cambios de remediación (FAQ, meta AdSense, script siempre visible).
 
+## 0. Bloqueante: email de contacto
+
+- [ ] Crear registros MX para `howmanycoffees.net` (el 24 dic 2026 no había ninguno, así que `contact@howmanycoffees.net` no recibe correo) y enviarse un mensaje de prueba
+
 ## 1. Search Console
 
 - [ ] Reenviar `https://www.howmanycoffees.net/sitemap.xml`
@@ -11,6 +15,7 @@ Usar **después de desplegar** los cambios de remediación (FAQ, meta AdSense, s
   - `https://www.howmanycoffees.net/en/contact`
   - `https://www.howmanycoffees.net/en/privacy`
 - [ ] Confirmar que `/en/blog` redirige a `/en/faq` (301)
+- [ ] Confirmar que `/fr/faq` (y demás idiomas sin traducir) tiene canonical a `/en/faq` y no está en el sitemap
 - [ ] Verificar con `site:howmanycoffees.net faq` que Google indexa la nueva página
 
 ## 2. Verificación técnica en producción
@@ -28,7 +33,7 @@ Usar **después de desplegar** los cambios de remediación (FAQ, meta AdSense, s
 ## 4. AdSense
 
 - [ ] Ir a **Sitios** → `howmanycoffees.net` → **Solicitar revisión**
-- [ ] Mensaje sugerido: _"We replaced the blog with a comprehensive FAQ page (20 questions), added AdSense verification meta and script with Consent Mode, strengthened the About page with verifiable author info, and set 301 redirects from old /blog URLs to /faq."_
+- [ ] Mensaje sugerido: _"We added a coffee habit cost calculator, custom price per cup, and exchange rates refreshed daily with their date and source. We corrected inaccurate content, fixed translations, and consolidated untranslated FAQ pages."_
 
 ## 5. Después de la aprobación
 

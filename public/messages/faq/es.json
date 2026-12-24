@@ -3,7 +3,7 @@
   "metadataDescription": "Respuestas sobre CoffeeCalc: cómo funciona la calculadora de costo de café, precios estimados, presupuesto, monedas, privacidad y cookies.",
   "title": "Preguntas frecuentes",
   "intro": "Todo lo que necesitas saber sobre CoffeeCalc: cómo funcionan los cálculos, de dónde salen los promedios de precio, cómo presupuestar en tazas de café y cómo manejamos la privacidad.",
-  "lastUpdated": "Última actualización: 31 de agosto de 2026",
+  "lastUpdated": "Última actualización: 24 de diciembre de 2026",
   "sectionTitles": {
     "calculator": "Usar la calculadora",
     "prices": "Precios del café y monedas",
@@ -41,15 +41,15 @@
     },
     "faq8": {
       "q": "¿Por qué espresso, latte y cappuccino cuestan distinto?",
-      "a": "El espresso usa menos leche y menos tiempo de barista, por eso ancla el extremo bajo cerca de $2.50. El cappuccino añade leche espumada—~$4.50 de promedio. El latte lleva más leche y suele ir en vaso más grande—~$5. El mocha suma chocolate y jarabe, hacia $5.50. El cold brew ocupa inventario horas, así que ronda $4.50. CoffeeCalc refleja esas diferencias estables entre categorías."
+      "a": "El espresso usa menos leche y menos tiempo de barista, por eso ancla el extremo bajo cerca de $2.50. El cappuccino añade leche espumada—~$4.50 de promedio. El latte lleva más leche y suele ir en vaso más grande—~$5. El mocha suma chocolate y jarabe, hacia $5.50. El cold brew ocupa inventario horas, así que ronda $4. CoffeeCalc refleja esas diferencias estables entre categorías."
     },
     "faq9": {
       "q": "¿Con qué frecuencia se actualizan los tipos de cambio?",
-      "a": "Los tipos de cambio en CoffeeCalc son estimaciones aproximadas, no cotizaciones en tiempo real. Los actualizamos periódicamente para que las comparaciones multi-moneda sigan siendo razonables. Movimientos grandes de moneda pueden volver los resultados ligeramente desactualizados. Para contratos, transferencias o impuestos, usa la tasa oficial de tu banco."
+      "a": "Una vez al día, desde ExchangeRate-API. La fecha de las tasas en uso aparece debajo de la tabla de precios en la página de inicio. Son estimaciones de mercado medio: para contratos, transferencias o impuestos, usa la tasa oficial de tu banco."
     },
     "faq10": {
       "q": "¿Por qué mi resultado puede diferir de lo que pago en mi cafetería?",
-      "a": "Tu local puede cobrar más o menos que nuestro promedio por alquiler, mano de obra, marca, tamaño de vaso, leches alternativas e impuestos. Un tostador en zona cara puede cobrar $7 por un latte mientras una cadena suburbana cobra $4. CoffeeCalc usa promedios intermedios para comparar de forma consistente. Úsalo para escala relativa—«esto cuesta cincuenta lattes»—no para igualar tu último recibo."
+      "a": "Tu local puede cobrar más o menos que nuestro promedio por alquiler, mano de obra, marca, tamaño de vaso, leches alternativas e impuestos. Un tostador en zona cara puede cobrar $7 por un latte mientras una cadena suburbana cobra $4. CoffeeCalc usa promedios intermedios para comparar de forma consistente. También puedes introducir tu propio precio por taza en lugar del promedio. Úsalo para escala relativa—«esto cuesta cincuenta lattes»—no para igualar tu último recibo."
     },
     "faq11": {
       "q": "¿Cómo puedo presupuestar mi gasto mensual en café?",
@@ -65,7 +65,7 @@
     },
     "faq14": {
       "q": "¿Cómo comparar salarios entre países usando café?",
-      "a": "Ingresa cada salario mensual en su moneda local, elige el mismo tipo de bebida y compara conteos de tazas. Un salario nominal más alto en ciudad cara puede comprar menos lattes que uno menor en otro lugar. Ver «3.200 lattes al año» frente a «2.100» suele ser más tangible que solo convertir moneda. Combínalo con contexto de costo de vida para decisiones serias."
+      "a": "Ingresa cada salario mensual en su moneda local, elige la misma bebida y sustituye el precio de referencia por lo que cuesta esa bebida en cada ciudad. Este último paso es clave: el precio de referencia es un promedio de EE. UU. convertido por tipo de cambio, así que sin un precio local solo comparas monedas. Combínalo con datos de alquiler e impuestos para decisiones serias."
     },
     "faq15": {
       "q": "¿Cómo recortar gasto en cafetería sin dejar el café?",

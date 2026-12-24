@@ -3,7 +3,7 @@
   "metadataDescription": "Answers about CoffeeCalc: how the coffee cost calculator works, drink price estimates, budgeting tips, currencies, privacy, and cookies.",
   "title": "Frequently Asked Questions",
   "intro": "Everything you need to know about CoffeeCalc — how calculations work, where price averages come from, budgeting with coffee cups, and how we handle privacy.",
-  "lastUpdated": "Last updated: August 31, 2026",
+  "lastUpdated": "Last updated: December 24, 2026",
   "sectionTitles": {
     "calculator": "Using the calculator",
     "prices": "Coffee prices and currencies",
@@ -41,15 +41,15 @@
     },
     "faq8": {
       "q": "Why do espresso, latte, and cappuccino cost different amounts?",
-      "a": "Espresso uses less milk and less barista time, so it anchors the low end near $2.50. A cappuccino adds steamed milk and foam—about $4.50 on average. A latte uses more milk and often a larger cup—around $5. Mochas add chocolate and syrup, pushing toward $5.50. Cold brew ties up inventory for hours, so cafés price it near $4.50. CoffeeCalc reflects these stable gaps between categories."
+      "a": "Espresso uses less milk and less barista time, so it anchors the low end near $2.50. A cappuccino adds steamed milk and foam—about $4.50 on average. A latte uses more milk and often a larger cup—around $5. Mochas add chocolate and syrup, pushing toward $5.50. Cold brew ties up inventory for hours, so cafés price it near $4. CoffeeCalc reflects these stable gaps between categories."
     },
     "faq9": {
       "q": "How often are exchange rates updated?",
-      "a": "Exchange rates in CoffeeCalc are approximate estimates, not live forex feeds. We update them periodically to keep multi-currency comparisons reasonable for budgeting and travel. Daily swings are usually small enough that a rough rate still gives a useful cup count, but large currency moves can make results slightly stale. For contracts, transfers, or tax reporting, use an official rate from your bank."
+      "a": "Once a day, from ExchangeRate-API. The date of the rates in use appears below the price table on the home page. They are mid-market estimates, so for contracts, transfers, or tax reporting, use an official rate from your bank."
     },
     "faq10": {
       "q": "Why might my result differ from what I pay at my local café?",
-      "a": "Your shop may charge more or less than our reference average because of rent, labor, brand, cup size, alternative milks, and local taxes. A roaster in a high-rent district might charge $7 for a latte while a suburban chain charges $4. CoffeeCalc uses middle-ground averages so comparisons stay consistent. Use the tool for relative scale—\"this costs fifty lattes\"—not an exact match to yesterday's receipt."
+      "a": "Your shop may charge more or less than our reference average because of rent, labor, brand, cup size, alternative milks, and local taxes. A roaster in a high-rent district might charge $7 for a latte while a suburban chain charges $4. CoffeeCalc uses middle-ground averages so comparisons stay consistent. You can also enter your own price per cup to replace the average. Use the tool for relative scale—\"this costs fifty lattes\"—not an exact match to yesterday's receipt."
     },
     "faq11": {
       "q": "How can I budget my monthly coffee spending?",
@@ -65,7 +65,7 @@
     },
     "faq14": {
       "q": "How can I compare salaries across countries using coffee?",
-      "a": "Enter each monthly salary in its local currency, pick the same drink type, and compare cup counts. A higher nominal salary in an expensive city may buy fewer lattes than a lower salary elsewhere. Seeing \"3,200 lattes per year\" versus \"2,100 lattes\" is often more tangible than raw currency conversion alone. Pair with local cost-of-living context for serious decisions."
+      "a": "Enter each monthly salary in its local currency, pick the same drink, and replace the reference price with what that drink costs in each city. That last step matters: the reference price is a U.S. average converted by exchange rate, so without a local price you are only comparing currencies. Pair the result with rent and tax data for serious decisions."
     },
     "faq15": {
       "q": "How do I cut café spending without quitting coffee?",

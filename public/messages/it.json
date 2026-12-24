@@ -41,7 +41,6 @@
     "funFactLabel": "☕ Lo sapevi?",
     "funFacts": [
       "La Finlandia consuma più caffè pro capite — circa 12 kg a persona all'anno!",
-      "Il caffè è la seconda materia prima commerciata al mondo, dopo il petrolio grezzo.",
       "Gli italiani amano l'espresso: milioni di tazzine ogni giorno.",
       "Un latte a Zurigo può costare intorno a 7,50 $ — tra i più cari al mondo.",
       "Il Brasile produce circa un terzo del caffè mondiale."
@@ -65,7 +64,7 @@
     "howItWorksStep4": "Leggi il risultato: quante tazze rappresenta il tuo importo al prezzo medio della bevanda scelta nella tua valuta.",
     "howItWorksExample": "Esempio: inserisci 50 $, seleziona USD e scegli Latte (~5 $ ciascuno). CoffeeCalc mostra 10 tazze — cioè 50 $ equivalgono a circa dieci latte a prezzi medi dei bar negli Stati Uniti.",
     "methodologyTitle": "Come stimiamo i prezzi del caffè",
-    "methodologyText": "CoffeeCalc usa prezzi medi di riferimento per tipo di bevanda, mantenuti in USD e convertiti in altre valute con tassi di cambio approssimativi. L'espresso si aggira intorno a 2,50 $, il latte circa 5 $ e il mocha verso 5,50 $ — cifre tipiche dei bar specializzati negli Stati Uniti e mercati simili, non caffè promozionale o da supermercato. I tassi di cambio vengono aggiornati periodicamente ma sono stime, non quotazioni in tempo reale.",
+    "methodologyText": "CoffeeCalc usa prezzi medi di riferimento per tipo di bevanda, mantenuti in USD e convertiti in altre valute con tassi di cambio approssimativi. L'espresso si aggira intorno a 2,50 $, il latte circa 5 $ e il mocha verso 5,50 $ — cifre tipiche dei bar specializzati negli Stati Uniti e mercati simili, non caffè promozionale o da supermercato. I tassi di cambio vengono aggiornati ogni giorno. Nelle altre valute mostriamo il prezzo di riferimento USA convertito, non i prezzi locali: inserisci il tuo prezzo per tazza per un risultato locale.",
     "methodologyDisclaimer": "I prezzi reali nei bar variano per città, quartiere, marca e stagione. CoffeeCalc offre un riferimento rapido per prospettiva e confronto — non un preventivo del tuo barista locale. Verifica sempre i prezzi localmente quando la spesa conta.",
     "comparisonTitle": "Prezzi medi per bevanda e valuta",
     "comparisonCaption": "Prezzi medi approssimativi per tipo di bevanda in USD, EUR e GBP. Valori stimati per confronto rapido.",
@@ -74,21 +73,11 @@
     "useCase1Title": "Budget mensile",
     "useCase1Text": "Somma le spese ricorrenti — streaming, palestra, telefono — e converti ciascuna in tazze di caffè. Un abbonamento da 15 $ sono circa tre latte al mese; una bolletta da 120 $, circa ventiquattro. Vedere i costi in un rituale quotidiano che già conosci rende più chiare le scelte quando si stringe il budget.",
     "useCase2Title": "Confrontare stipendi tra paesi",
-    "useCase2Text": "Le offerte di lavoro in valute diverse sono difficili da confrontare a colpo d'occhio. Inserisci uno stipendio mensile in ogni valuta, scegli una bevanda e vedi quante tazze al mese rappresenta. Uno stipendio nominale più alto in una città cara può comprare meno latte che uno più basso altrove — CoffeeCalc lo rende tangibile senza fogli di calcolo.",
+    "useCase2Text": "Le offerte di lavoro in valute diverse sono difficili da confrontare a colpo d'occhio. Inserisci ogni stipendio mensile nella sua valuta e sostituisci il prezzo di riferimento con quanto costa davvero la tua bevanda in quella città. Così il numero di tazze riflette i prezzi locali e non solo il cambio.",
     "useCase3Title": "Capire inflazione e prezzi in aumento",
     "useCase3Text": "Quando qualcosa che costava «cinque caffè» ora ne costa otto, il salto si percepisce meglio di una percentuale da sola. Inserisci il prezzo dell'anno scorso e quello di oggi affiancati, o confronta un importo storico con l'attuale. CoffeeCalc traduce l'inflazione astratta in termini quotidiani da condividere con amici o famiglia.",
     "faq5Q": "Da dove provengono i prezzi medi delle bevande in CoffeeCalc?",
     "faq5A": "Manteniamo medie di riferimento per tipo di bevanda basate su prezzi tipici dei bar specializzati negli Stati Uniti e mercati comparabili — espresso intorno a 2,50 $, cappuccino vicino a 4,50 $, latte circa 5 $ e mocha verso 5,50 $. Non provengono da una singola catena; riflettono stime combinate da sondaggi pubblici, menu e report regionali. I prezzi cambiano nel tempo e differiscono per quartiere, quindi li trattiamo come riferimenti stabili, non quotazioni live. Quando aggiorniamo le medie, rivediamo il calcolatore e lo segnaliamo nella pagina Informazioni.",
-    "faq6Q": "Con quale frequenza vengono aggiornati i tassi di cambio in CoffeeCalc?",
-    "faq6A": "I tassi di cambio in CoffeeCalc sono stime approssimative, non feed forex in tempo reale. Li aggiorniamo periodicamente per mantenere confronti multi-valuta ragionevoli per budget e pianificazione di viaggio. Le oscillazioni giornaliere sono di solito abbastanza piccole perché un tasso approssimativo dia ancora un conteggio utile di tazze, ma grandi movimenti valutari possono rendere i risultati leggermente datati fino al prossimo aggiornamento. Per decisioni finanziarie importanti — contratti, bonifici o dichiarazioni fiscali — usa un tasso ufficiale della tua banca o banca centrale. CoffeeCalc è pensato per prospettiva rapida, non trading di precisione.",
-    "faq7Q": "Posso usare CoffeeCalc per pianificare le spese di viaggio?",
-    "faq7A": "Sì. Scegli la valuta della destinazione, inserisci un budget giornaliero o settimanale e seleziona la bevanda che ordini più spesso all'estero. Il risultato mostra approssimativamente quante visite al bar copre quel budget a prezzi medi locali. Combinalo con i nostri página de preguntas frecuentes sui costi del caffè per paese. Ricorda che zone turistiche e aeroporti spesso costano più dei bar di quartiere — tratta il numero come punto di partenza. Aumenta l'importo se sai che frequenterai soprattutto locali premium o vuoi margine per mance e tasse non incluse nelle medie.",
-    "faq8Q": "Perché il mio risultato può differire da quanto pago nel mio bar locale?",
-    "faq8A": "Il tuo locale può addebitare più o meno della nostra media di riferimento per molte ragioni: affitto, manodopera, posizionamento del brand, dimensione della tazza, latte alternative e tasse locali. Un torrefattore indipendente in un quartiere costoso può chiedere 7 $ per un latte mentre una catena in periferia ne chiede 4. CoffeeCalc usa di proposito medie intermedie perché i confronti restino coerenti tra bevande e valute. Usa lo strumento per scala relativa — «questo gadget costa cinquanta latte» — invece di aspettarti una corrispondenza esatta con lo scontrino di ieri.",
-    "faq9Q": "CoffeeCalc memorizza gli importi che inserisco?",
-    "faq9A": "No. I calcoli avvengono interamente nel tuo browser. Gli importi digitati non vengono inviati ai server di CoffeeCalc né salvati in un account — non offriamo registrazione. L'analitica opzionale, solo se accetti i cookie, può registrare visualizzazioni aggregate di pagine tramite Google Tag Manager, ma non i numeri specifici che inserisci nel calcolatore. La tua scelta di consenso è salvata localmente nel browser. Se condividi un risultato con il pulsante di condivisione, viene copiato solo il testo generato; non registriamo quell'azione lato server.",
-    "faq10Q": "Come devo leggere la tabella comparativa dei prezzi in questa pagina?",
-    "faq10A": "La tabella mostra prezzi medi approssimativi per tipo di bevanda convertiti in USD, EUR e GBP con i nostri tassi di riferimento. Aiuta a vedere come espresso, latte e altre bevande si posizionano tra loro nella stessa valuta, o a confrontare una bevanda tra regioni a colpo d'occhio. I numeri sono arrotondati per leggibilità e non includono tasse, mance o sconti fedeltà. Usa la tabella insieme al calcolatore: scegli bevanda e valuta secondo le tue abitudini e inserisci importi reali che ti interessano. Per analisi regionali più approfondite, consulta i nostri post del blog sui prezzi del caffè per paese.",
     "howToName": "Come convertire qualsiasi prezzo in tazze di caffè",
     "howToDescription": "Usa CoffeeCalc per trasformare qualsiasi importo in un numero approssimativo di tazze di caffè inserendo un importo, scegliendo una valuta e selezionando un tipo di bevanda.",
     "howToStep1Name": "Inserisci il tuo importo",
@@ -117,7 +106,18 @@
     "brandLine": "☕ CoffeeCalc — {footer}",
     "faqCtaTitle": "Altre domande su CoffeeCalc?",
     "faqCtaText": "Le nostre FAQ spiegano il calcolatore, i prezzi regionali del caffè, il budget in tazze, le valute, la privacy e i cookie.",
-    "faqCtaLink": "Vedi tutte le domande frequenti"
+    "faqCtaLink": "Vedi tutte le domande frequenti",
+    "labelOwnPrice": "Il tuo prezzo per tazza (facoltativo)",
+    "ownPriceHint": "Lascia vuoto per usare il prezzo di riferimento.",
+    "habitTitle": "Quanto costa la tua abitudine al caffè?",
+    "habitIntro": "Usa la bevanda, la valuta e il prezzo per tazza scelti sopra. Aggiungi quanto ti costa una tazza a casa per vedere la differenza.",
+    "habitCups": "Tazze a settimana",
+    "habitHome": "Costo per tazza a casa (facoltativo)",
+    "habitMonth": "Al mese",
+    "habitYear": "All'anno",
+    "habitSaving": "Risparmio annuo preparandolo a casa",
+    "habitBasis": "Calcolato a {price} per {type}.",
+    "ratesAsOf": "Tassi di cambio del {date}."
   },
   "Legal": {
     "navPrivacy": "Informativa sulla privacy",
@@ -248,7 +248,7 @@
         },
         "connect": {
           "title": "Contatti e approfondimenti",
-          "body": "Domande, feedback o dubbi sulla privacy? Visita la nostra pagina Contatti per scrivere ad Yeison Montoya all'indirizzo contact@howmanycoffees.net. Per guide più approfondite su budget, viaggi e prezzi del caffè nel mondo, sfoglia il FAQ de CoffeeCalc collegato dal footer e dalla home page."
+          "body": "Domande, feedback o dubbi sulla privacy? Visita la nostra pagina Contatti per scrivere ad Yeison Montoya all'indirizzo contact@howmanycoffees.net. Per guide più approfondite su budget, viaggi e prezzi del caffè nel mondo, sfoglia le FAQ di CoffeeCalc collegate dal footer e dalla home page."
         }
       }
     },
@@ -281,7 +281,7 @@
         },
         "feedback": {
           "title": "Feedback e suggerimenti",
-          "body": "Accogliamo idee per rendere CoffeeCalc più chiaro, veloce o utile — nuovi tipi di bevanda, valute, página de preguntas frecuentes o miglioramenti di accessibilità. Invia suggerimenti a contact@howmanycoffees.net con il maggior dettaglio possibile. Non possiamo implementare ogni richiesta, ma leggiamo tutti i messaggi e diamo priorità ai cambiamenti che aiutano più visitatori."
+          "body": "Accogliamo idee per rendere CoffeeCalc più chiaro, veloce o utile — nuovi tipi di bevanda, valute, argomenti per le FAQ o miglioramenti di accessibilità. Invia suggerimenti a contact@howmanycoffees.net con il maggior dettaglio possibile. Non possiamo implementare ogni richiesta, ma leggiamo tutti i messaggi e diamo priorità ai cambiamenti che aiutano più visitatori."
         },
         "responseExpectations": {
           "title": "Cosa aspettarsi",

@@ -12,12 +12,15 @@ interface CoffeeCalcPrefs {
   amountInput: string;
   currency: CurrencyCode;
   selectedCoffee: CoffeeId;
+  /** Own price per cup in `currency`; empty means the reference price. */
+  customPrice: string;
 }
 
 export const COFFEE_CALC_DEFAULT_PREFS: CoffeeCalcPrefs = {
   amountInput: "100",
   currency: "USD",
   selectedCoffee: "cappuccino",
+  customPrice: "",
 };
 
 const DEFAULT = COFFEE_CALC_DEFAULT_PREFS;
@@ -88,12 +91,22 @@ export const useCoffeeCalcStore = () => {
   }, []);
 
   const setCurrency = useCallback((value: CurrencyCode) => {
-    updatePrefs((prev) => ({ ...prev, currency: value }));
+    updatePrefs((prev) => ({ ...prev, currency: value, customPrice: "" }));
   }, []);
 
   const setSelectedCoffee = useCallback((value: CoffeeId) => {
-    updatePrefs((prev) => ({ ...prev, selectedCoffee: value }));
+    updatePrefs((prev) => ({ ...prev, selectedCoffee: value, customPrice: "" }));
   }, []);
 
-  return { ...prefs, setAmountInput, setCurrency, setSelectedCoffee };
+  const setCustomPrice = useCallback((value: string) => {
+    updatePrefs((prev) => ({ ...prev, customPrice: value }));
+  }, []);
+
+  return {
+    ...prefs,
+    setAmountInput,
+    setCurrency,
+    setSelectedCoffee,
+    setCustomPrice,
+  };
 };

@@ -2,7 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FaqPageShell } from "@/components/coffee-calc/faq-page-shell";
 import { BASE_URL } from "@/lib/config";
 import { getFaqPageMetadata } from "@/lib/faq-metadata";
-import { loadFaqMessages } from "@/lib/faq/messages";
+import { loadFaqMessages, resolveFaqLocale } from "@/lib/faq/messages";
 import { FAQ_ITEM_KEYS } from "@/lib/faq/types";
 import Script from "next/script";
 
@@ -30,8 +30,8 @@ const FaqPage = async ({ params }: Props) => {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": `${BASE_URL}/${locale}/faq#faq`,
-    inLanguage: locale,
+    "@id": `${BASE_URL}/${resolveFaqLocale(locale)}/faq#faq`,
+    inLanguage: resolveFaqLocale(locale),
     mainEntity: FAQ_ITEM_KEYS.map((key) => ({
       "@type": "Question",
       name: faq.items[key].q,
