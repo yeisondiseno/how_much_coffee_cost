@@ -41,7 +41,6 @@
     "funFactLabel": "☕ Wusstest du?",
     "funFacts": [
       "Finnland hat den höchsten Kaffeekonsum pro Kopf — etwa 12 kg pro Person und Jahr!",
-      "Kaffee ist das zweitmeist gehandelte Gut der Erde, direkt nach Rohöl.",
       "Deutsche trinken durchschnittlich etwa 164 Liter Kaffee pro Jahr.",
       "Ein Latte in Zürich kostet rund 7,50 $ — einer der teuersten weltweit.",
       "Brasilien produziert etwa ein Drittel des weltweiten Kaffees."
@@ -65,7 +64,7 @@
     "howItWorksStep4": "Lies das Ergebnis: wie viele Tassen dein Betrag zum Durchschnittspreis des gewählten Getränks in deiner Währung entspricht.",
     "howItWorksExample": "Beispiel: Gib 50 $ ein, wähle USD und Latte (~5 $ pro Stück). CoffeeCalc zeigt 10 Tassen — das heißt, 50 $ entsprechen etwa zehn Lattes zu durchschnittlichen US-Cafépreisen.",
     "methodologyTitle": "Wie wir Kaffeepreise schätzen",
-    "methodologyText": "CoffeeCalc nutzt Referenz-Durchschnittspreise pro Getränketyp, gepflegt in USD und in andere Währungen mit ungefähren Wechselkursen umgerechnet. Espresso liegt bei etwa 2,50 $, Latte um 5 $ und Mocha bei rund 5,50 $ — Werte typischer Spezialitäten-Cafés in den USA und ähnlichen Märkten, nicht Aktions- oder Supermarktkaffee. Wechselkurse werden periodisch aktualisiert, sind aber Schätzungen, keine Live-Kurse.",
+    "methodologyText": "CoffeeCalc nutzt Referenz-Durchschnittspreise pro Getränketyp, gepflegt in USD und in andere Währungen mit ungefähren Wechselkursen umgerechnet. Espresso liegt bei etwa 2,50 $, Latte um 5 $ und Mocha bei rund 5,50 $ — Werte typischer Spezialitäten-Cafés in den USA und ähnlichen Märkten, nicht Aktions- oder Supermarktkaffee. Wechselkurse werden täglich aktualisiert. Andere Währungen zeigen den umgerechneten US-Referenzpreis, nicht die Preise vor Ort: Gib deinen eigenen Preis pro Tasse ein, um ein lokales Ergebnis zu erhalten.",
     "methodologyDisclaimer": "Echte Cafépreise variieren je nach Stadt, Viertel, Marke und Saison. CoffeeCalc liefert einen schnellen Richtwert zur Einordnung und zum Vergleich — kein Angebot deines lokalen Baristas. Prüfe Preise vor wichtigen Ausgaben immer vor Ort.",
     "comparisonTitle": "Durchschnittspreise nach Getränk und Währung",
     "comparisonCaption": "Ungefähre Durchschnittspreise pro Getränketyp in USD, EUR und GBP. Schätzwerte für schnellen Vergleich.",
@@ -74,21 +73,11 @@
     "useCase1Title": "Monatsbudget",
     "useCase1Text": "Addiere wiederkehrende Ausgaben — Streaming, Fitnessstudio, Handyrechnung — und rechne jede in Kaffeetassen um. Ein 15-$-Abo sind etwa drei Lattes pro Monat; eine 120-$-Rechnung rund vierundzwanzig. Kosten in einem täglichen Ritual, das du kennst, machen Abwägungen beim Kürzen des Budgets klarer.",
     "useCase2Title": "Gehaltsvergleich zwischen Ländern",
-    "useCase2Text": "Jobangebote in verschiedenen Währungen sind schwer auf einen Blick zu vergleichen. Gib ein Monatsgehalt in jeder Währung ein, wähle ein Getränk und sieh, wie viele Tassen pro Monat es repräsentiert. Ein höheres Nominalegehalt in einer teuren Stadt kann weniger Lattes kaufen als ein niedrigeres anderswo — CoffeeCalc macht das ohne Tabellenkalkulation greifbar.",
+    "useCase2Text": "Jobangebote in verschiedenen Währungen sind schwer auf einen Blick zu vergleichen. Gib jedes Monatsgehalt in seiner Währung ein und ersetze den Referenzpreis durch das, was dein Getränk in dieser Stadt wirklich kostet. So spiegelt die Tassenzahl die Preise vor Ort wider und nicht nur den Wechselkurs.",
     "useCase3Title": "Inflation und steigende Preise verstehen",
     "useCase3Text": "Wenn etwas, das früher „fünf Kaffees“ kostete, jetzt acht kostet, spürt man den Sprung leichter als nur einen Prozentsatz. Gib den Preis vom letzten Jahr und heute nebeneinander ein oder vergleiche einen historischen Betrag mit heute. CoffeeCalc übersetzt abstrakte Inflation in Alltagssprache, die du mit Freunden oder Familie teilen kannst.",
     "faq5Q": "Woher stammen die Durchschnittspreise in CoffeeCalc?",
     "faq5A": "Wir pflegen Referenz-Durchschnitte pro Getränketyp basierend auf typischen Spezialitäten-Cafépreisen in den USA und vergleichbaren Märkten — Espresso um 2,50 $, Cappuccino nahe 4,50 $, Latte etwa 5 $ und Mocha rund 5,50 $. Sie stammen nicht von einer einzelnen Kette; sie spiegeln kombinierte Schätzungen aus öffentlichen Preisumfragen, Speisekarten und regionalen Berichten wider. Preise ändern sich und unterscheiden sich je nach Viertel, daher behandeln wir sie als stabile Vergleichsmaßstäbe, nicht als Live-Angebote. Bei Aktualisierungen passen wir den Rechner an und vermerken Änderungen auf der Seite Über uns.",
-    "faq6Q": "Wie oft werden Wechselkurse in CoffeeCalc aktualisiert?",
-    "faq6A": "Wechselkurse in CoffeeCalc sind ungefähre Schätzungen, keine Echtzeit-Forex-Feeds. Wir aktualisieren sie periodisch, damit Multiwährungsvergleiche für Budget und Reiseplanung sinnvoll bleiben. Tägliche Schwankungen sind meist klein genug, dass ein grober Kurs noch eine nützliche Tassenanzahl liefert, aber große Währungsbewegungen können Ergebnisse bis zur nächsten Aktualisierung leicht veralten lassen. Für wichtige Finanzentscheidungen — Verträge, Überweisungen oder Steuererklärungen — nutze einen offiziellen Kurs deiner Bank oder Zentralbank. CoffeeCalc ist für schnelle Perspektive gedacht, nicht für präzises Trading.",
-    "faq7Q": "Kann ich CoffeeCalc für Reiseausgaben planen?",
-    "faq7A": "Ja. Wähle die Währung deines Reiseziels, gib ein Tages- oder Wochenbudget ein und wähle das Getränk, das du im Ausland am häufigsten bestellst. Das Ergebnis zeigt ungefähr, wie viele Cafébesuche das Budget bei durchschnittlichen lokalen Preisen abdeckt. Kombiniere das mit unseren página de preguntas frecuentes zu Kaffeekosten nach Ländern. Denke daran, dass Touristenviertel und Flughäfen oft mehr verlangen als Nachbarschaftscafés — behandle die Zahl als Planungsstartpunkt. Erhöhe den Betrag, wenn du vor allem Premium-Lokale besuchen wirst oder Trinkgeld und Steuern einplanen möchtest, die in den Durchschnitten nicht enthalten sind.",
-    "faq8Q": "Warum kann mein Ergebnis von meinem lokalen Café abweichen?",
-    "faq8A": "Dein Lokal kann aus vielen Gründen mehr oder weniger verlangen als unser Referenzdurchschnitt: Miete, Lohnkosten, Markenpositionierung, Bechergröße, Milchalternativen und lokale Steuern. Ein unabhängiger Röster in einem teuren Viertel verlangt vielleicht 7 $ für einen Latte, während eine Vorstadtkette 4 $ nimmt. CoffeeCalc nutzt bewusst mittlere Durchschnitte, damit Vergleiche über Getränke und Währungen konsistent bleiben. Nutze das Tool für relative Größenordnung — „dieses Gadget kostet fünfzig Lattes“ — statt eine exakte Übereinstimmung mit dem gestrigen Beleg zu erwarten.",
-    "faq9Q": "Speichert CoffeeCalc die Beträge, die ich eingebe?",
-    "faq9A": "Nein. Berechnungen laufen vollständig in deinem Browser. Eingegebene Beträge werden nicht an CoffeeCalc-Server gesendet oder in einem Konto gespeichert — wir bieten keine Konten an. Optionale Analysen, nur bei Cookie-Zustimmung, können aggregierte Seitenaufrufe über Google Tag Manager erfassen, aber nicht die konkreten Zahlen im Rechner. Deine Einwilligungswahl wird lokal im Browser gespeichert. Beim Teilen über den Share-Button wird nur der generierte Text kopiert; wir protokollieren das serverseitig nicht.",
-    "faq10Q": "Wie soll ich die Preisvergleichstabelle auf dieser Seite lesen?",
-    "faq10A": "Die Tabelle zeigt ungefähre Durchschnittspreise pro Getränketyp, umgerechnet in USD, EUR und GBP mit unseren Referenzkursen. Sie hilft zu sehen, wie Espresso, Latte und andere Getränke in derselben Währung zueinander stehen oder ein Getränk zwischen Regionen auf einen Blick zu vergleichen. Zahlen sind zur Lesbarkeit gerundet und enthalten keine Steuern, Trinkgelder oder Treuerabatte. Nutze die Tabelle zusammen mit dem Rechner: wähle Getränk und Währung passend zu deinen Gewohnheiten und gib reale Beträge ein. Für tiefere regionale Aufschlüsselungen sieh unsere Blog-Beiträge zu Kaffeepreisen nach Ländern.",
     "howToName": "So rechnest du jeden Preis in Kaffeetassen um",
     "howToDescription": "Nutze CoffeeCalc, um jeden Geldbetrag in eine ungefähre Anzahl Kaffeetassen umzuwandeln, indem du einen Betrag eingibst, eine Währung wählst und einen Getränketyp auswählst.",
     "howToStep1Name": "Betrag eingeben",
@@ -117,7 +106,18 @@
     "brandLine": "☕ CoffeeCalc — {footer}",
     "faqCtaTitle": "Weitere Fragen zu CoffeeCalc?",
     "faqCtaText": "Unsere FAQ erklärt den Rechner, regionale Kaffeepreise, Budget in Tassen, Währungen, Datenschutz und Cookies.",
-    "faqCtaLink": "Alle häufig gestellten Fragen ansehen"
+    "faqCtaLink": "Alle häufig gestellten Fragen ansehen",
+    "labelOwnPrice": "Dein Preis pro Tasse (optional)",
+    "ownPriceHint": "Leer lassen, um den Referenzpreis zu verwenden.",
+    "habitTitle": "Was kostet deine Kaffeegewohnheit?",
+    "habitIntro": "Verwendet Getränk, Währung und Preis pro Tasse von oben. Ergänze, was eine Tasse zu Hause kostet, um den Unterschied zu sehen.",
+    "habitCups": "Tassen pro Woche",
+    "habitHome": "Kosten pro Tasse zu Hause (optional)",
+    "habitMonth": "Pro Monat",
+    "habitYear": "Pro Jahr",
+    "habitSaving": "Jährliche Ersparnis bei Zubereitung zu Hause",
+    "habitBasis": "Berechnet mit {price} pro {type}.",
+    "ratesAsOf": "Wechselkurse vom {date}."
   },
   "Legal": {
     "navPrivacy": "Datenschutzerklärung",
@@ -248,7 +248,7 @@
         },
         "connect": {
           "title": "Kontakt und weiterlesen",
-          "body": "Fragen, Feedback oder Datenschutzbedenken? Besuchen Sie unsere Kontaktseite, um Yeison Montoya per E-Mail unter contact@howmanycoffees.net zu erreichen. Für ausführlichere Guides zu Budget, Reisen und Kaffeepreisen weltweit durchstöbern Sie den FAQ de CoffeeCalc, verlinkt in der Fußzeile und auf der Startseite."
+          "body": "Fragen, Feedback oder Datenschutzbedenken? Besuchen Sie unsere Kontaktseite, um Yeison Montoya per E-Mail unter contact@howmanycoffees.net zu erreichen. Für ausführlichere Guides zu Budget, Reisen und Kaffeepreisen weltweit durchstöbern Sie die CoffeeCalc-FAQ, verlinkt in der Fußzeile und auf der Startseite."
         }
       }
     },

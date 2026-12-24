@@ -3,11 +3,20 @@ import { getTranslations } from "next-intl/server";
 // Components (local)
 import { CoffeeCalcPriceTable } from "@/components/coffee-calc/coffee-calc-price-table";
 import { Link } from "@/i18n/navigation";
+import type { ExchangeRates } from "@/lib/coffee-calc-data";
 import { HOME_FAQ_COUNT } from "@/lib/faq/types";
 
 const FAQ_COUNT = HOME_FAQ_COUNT;
 
-export const CoffeeCalcSeoBlock = async () => {
+type CoffeeCalcSeoBlockProps = Readonly<{
+  rates: ExchangeRates;
+  ratesUpdatedAt: string;
+}>;
+
+export const CoffeeCalcSeoBlock = async ({
+  rates,
+  ratesUpdatedAt,
+}: CoffeeCalcSeoBlockProps) => {
   const t = await getTranslations("CoffeeCalc");
 
   const faqEntries = Array.from({ length: FAQ_COUNT }, (_, index) => {
@@ -54,7 +63,7 @@ export const CoffeeCalcSeoBlock = async () => {
 
       <section className="coffee-calc-seo-section">
         <h3>{t("comparisonTitle")}</h3>
-        <CoffeeCalcPriceTable />
+        <CoffeeCalcPriceTable rates={rates} ratesUpdatedAt={ratesUpdatedAt} />
       </section>
 
       <section className="coffee-calc-seo-section">

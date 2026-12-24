@@ -18,24 +18,65 @@ export const COFFEE_PRICES_USD: Record<CoffeeId, number> = {
   coldBrew: 4,
 };
 
-export const EXCHANGE_RATES = {
+/** Units per USD, used only when the daily rate feed is unavailable. */
+export const FALLBACK_RATES = {
   USD: 1,
-  EUR: 0.92,
-  GBP: 0.79,
-  COP: 4200,
-  MXN: 17.2,
-  BRL: 5,
-  ARS: 870,
-  JPY: 150,
-  CNY: 7.25,
-  INR: 83.5,
-  CAD: 1.36,
-  AUD: 1.54,
-  CHF: 0.88,
-  KRW: 1340,
-} as const;
+  EUR: 0.9365,
+  GBP: 0.7842,
+  COP: 3480,
+  MXN: 19.93,
+  BRL: 5.653,
+  ARS: 1629,
+  JPY: 161.8,
+  CNY: 6.711,
+  INR: 92.91,
+  CAD: 1.437,
+  AUD: 1.539,
+  CHF: 0.8659,
+  KRW: 1338,
+};
 
-export type CurrencyCode = keyof typeof EXCHANGE_RATES;
+export const FALLBACK_RATES_DATE = "2026-12-24T00:00:00.000Z";
+
+export type CurrencyCode = keyof typeof FALLBACK_RATES;
+
+export type ExchangeRates = Record<CurrencyCode, number>;
+
+/** Returns null unless every supported currency has a usable rate. */
+export const pickRates = (
+  rates: Partial<Record<string, unknown>> | undefined,
+): ExchangeRates | null => {
+  const codes = Object.keys(FALLBACK_RATES) as CurrencyCode[];
+  const valid = codes.every((code) => {
+    const rate = rates?.[code];
+    return typeof rate === "number" && Number.isFinite(rate) && rate > 0;
+  });
+  return valid
+    ? (Object.fromEntries(
+        codes.map((code) => [code, rates?.[code]]),
+      ) as ExchangeRates)
+    : null;
+};
+
+/** The visitor's own price wins over the converted U.S. reference price. */
+export const getCupPrice = (
+  coffee: CoffeeId,
+  currency: CurrencyCode,
+  customPrice: string,
+  rates: ExchangeRates,
+): number => {
+  const own = Number.parseFloat(customPrice);
+  return own > 0 ? own : COFFEE_PRICES_USD[coffee] * rates[currency];
+};
+
+/** The epsilon keeps 0.3 / 0.1 at 3 cups instead of 2. */
+export const getCupCount = (amount: number, cupPrice: number): number =>
+  Math.floor(amount / cupPrice + 1e-9);
+
+export const getHabitCost = (cupsPerWeek: number, cupPrice: number) => {
+  const year = cupsPerWeek * 52 * cupPrice;
+  return { month: year / 12, year };
+};
 
 export const CURRENCY_SYMBOLS: Record<CurrencyCode, string> = {
   USD: "$",

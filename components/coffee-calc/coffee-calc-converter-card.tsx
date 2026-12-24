@@ -23,12 +23,20 @@ import {
   CURRENCY_LOCALE,
   CURRENCY_OPTIONS,
   CURRENCY_SYMBOLS,
-  EXCHANGE_RATES,
+  getCupCount,
+  getCupPrice,
   isZeroDecimalCurrency,
   type CurrencyCode,
+  type ExchangeRates,
 } from "@/lib/coffee-calc-data";
 
-export const CoffeeCalcConverterCard = () => {
+type CoffeeCalcConverterCardProps = Readonly<{
+  rates: ExchangeRates;
+}>;
+
+export const CoffeeCalcConverterCard = ({
+  rates,
+}: CoffeeCalcConverterCardProps) => {
   // Hooks
   const t = useTranslations("CoffeeCalc");
   const tCoffee = useTranslations("CoffeeCalc.coffeeNames");
@@ -36,9 +44,11 @@ export const CoffeeCalcConverterCard = () => {
     amountInput,
     currency,
     selectedCoffee,
+    customPrice,
     setAmountInput,
     setCurrency,
     setSelectedCoffee,
+    setCustomPrice,
   } = useCoffeeCalcStore();
 
   // State
@@ -65,19 +75,10 @@ export const CoffeeCalcConverterCard = () => {
     return Number.isFinite(n) && n >= 0 ? n : 0;
   }, [amountInput]);
 
-  const coffeeCount = useMemo(() => {
-    if (amount <= 0) return 0;
-    const amountUSD = amount / EXCHANGE_RATES[currency];
-    return Math.floor(amountUSD / COFFEE_PRICES_USD[selectedCoffee]);
-  }, [amount, currency, selectedCoffee]);
-
-  const formattedPrice = useMemo(() => {
-    const localPrice =
-      COFFEE_PRICES_USD[selectedCoffee] * EXCHANGE_RATES[currency];
-    return (
-      CURRENCY_SYMBOLS[currency] + formatAmountForLocale(localPrice, currency)
-    );
-  }, [currency, selectedCoffee]);
+  const cupPrice = getCupPrice(selectedCoffee, currency, customPrice, rates);
+  const coffeeCount = getCupCount(amount, cupPrice);
+  const formattedPrice =
+    CURRENCY_SYMBOLS[currency] + formatAmountForLocale(cupPrice, currency);
 
   const coffeeName = tCoffee(selectedCoffee);
 
@@ -248,7 +249,7 @@ export const CoffeeCalcConverterCard = () => {
 
         <fieldset
           className="coffee-calc-input-group"
-          style={{ border: "none", padding: 0, margin: 0 }}
+          style={{ border: "none", padding: 0, margin: "0 0 24px" }}
         >
           <legend className="coffee-calc-input-label">
             {t("labelCoffee")}
@@ -256,7 +257,7 @@ export const CoffeeCalcConverterCard = () => {
           <ul className="coffee-calc-types list-none p-0 m-0">
             {COFFEE_TYPES.map((c) => {
               const localPrice =
-                COFFEE_PRICES_USD[c.id] * EXCHANGE_RATES[currency];
+                COFFEE_PRICES_USD[c.id] * rates[currency];
               const label = formatAmountForLocale(localPrice, currency);
               const name = tCoffee(c.id);
               return (
@@ -285,6 +286,27 @@ export const CoffeeCalcConverterCard = () => {
             })}
           </ul>
         </fieldset>
+
+        <div className="coffee-calc-input-group">
+          <label className="coffee-calc-input-label" htmlFor="coffee-own-price">
+            {t("labelOwnPrice")}
+          </label>
+          {/* Native input: the shared Input rewrites value, which drops a trailing decimal in number fields. */}
+          <input
+            id="coffee-own-price"
+            type="number"
+            min="0"
+            step="any"
+            inputMode="decimal"
+            className="coffee-calc-number-input"
+            aria-describedby="coffee-own-price-hint"
+            value={customPrice}
+            onChange={(e) => setCustomPrice(e.target.value)}
+          />
+          <p id="coffee-own-price-hint" className="coffee-calc-result-detail">
+            {t("ownPriceHint")}
+          </p>
+        </div>
 
         <div className="coffee-calc-divider">
           <div className="coffee-calc-divider-line" />

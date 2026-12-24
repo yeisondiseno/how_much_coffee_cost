@@ -1,7 +1,7 @@
 // Libraries
 import { getLocale } from "next-intl/server";
 // Libraries (local)
-import { loadFaqMessages } from "@/lib/faq/messages";
+import { loadFaqMessages, resolveFaqLocale } from "@/lib/faq/messages";
 import { FAQ_SECTION_ITEMS, FAQ_SECTION_KEYS } from "@/lib/faq/types";
 
 export const FaqContent = async () => {
@@ -9,7 +9,10 @@ export const FaqContent = async () => {
   const faq = await loadFaqMessages(locale);
 
   return (
-    <article className="coffee-calc-legal-article">
+    <article
+      className="coffee-calc-legal-article"
+      lang={resolveFaqLocale(locale)}
+    >
       <h1 className="coffee-calc-legal-title">{faq.title}</h1>
       <p className="coffee-calc-legal-updated">{faq.lastUpdated}</p>
       <p className="coffee-calc-legal-intro">{faq.intro}</p>
